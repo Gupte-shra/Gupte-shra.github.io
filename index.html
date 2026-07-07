@@ -313,6 +313,8 @@
     .proj-desc { font-size: 0.88rem; color: var(--grey); margin-bottom: 1.25rem; flex: 1; line-height: 1.7; }
     .proj-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
     .proj-tag { background: rgba(108,43,217,0.15); color: var(--violet); font-size: 0.73rem; font-weight: 600; padding: 3px 10px; border-radius: 99px; border: 1px solid rgba(155,77,255,0.2); }
+    .proj-link { display: inline-flex; align-items: center; gap: 5px; margin-top: 1.1rem; align-self: flex-start; color: var(--violet); font-size: 0.8rem; font-weight: 600; text-decoration: none !important; transition: color 0.2s, gap 0.2s; }
+    .proj-link:hover { color: var(--pink); gap: 9px; }
 
     /* Hobbies */
     #hobbies { background: radial-gradient(ellipse 70% 50% at 50% 100%, rgba(108,43,217,0.12) 0%, transparent 60%), var(--deep); }
@@ -533,6 +535,13 @@
     <p class="section-label">I' ll let my work do the talking here..</p>
     <h2 class="section-title">Projects</h2>
     <div class="proj-grid">
+      <div class="proj-card">
+        <div class="proj-icon">🔭</div>
+        <div class="proj-title">TalentLens — People &amp; Recruiting Analytics</div>
+        <div class="proj-desc">Built an end-to-end analytics platform — Python ETL feeding a SQL warehouse and an interactive Streamlit dashboard — surfacing recruiting-funnel, retention, and diversity insights. Added an AI "Ask-Your-Data" assistant on the Anthropic Claude API that turns plain-English questions into SQL, with a read-only human-in-the-loop guardrail.</div>
+        <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">SQL</span><span class="proj-tag">Streamlit</span><span class="proj-tag">Claude API</span><span class="proj-tag">ETL</span></div>
+        <a href="https://github.com/Gupte-shra/talentlens-analytics" target="_blank" class="proj-link">View project ↗</a>
+      </div>
       <div class="proj-card">
         <div class="proj-icon">🎵</div>
         <div class="proj-title">Spotify Music Analysis</div>
